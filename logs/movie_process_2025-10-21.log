@@ -1,0 +1,42 @@
+[2025-10-21 10:05:11] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:05:11] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:05:11] Processing poster file upload - IP: ::1
+[2025-10-21 10:05:11] Processing movie file upload - IP: ::1
+[2025-10-21 10:05:11] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-21 10:08:12] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:08:12] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:08:12] Processing poster file upload - IP: ::1
+[2025-10-21 10:08:12] Processing movie file upload - IP: ::1
+[2025-10-21 10:08:12] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-21 10:08:28] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:08:28] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:08:28] Processing poster file upload - IP: ::1
+[2025-10-21 10:08:28] Processing movie file upload - IP: ::1
+[2025-10-21 10:08:28] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-21 10:09:57] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:09:57] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:09:57] Processing poster file upload - IP: ::1
+[2025-10-21 10:09:57] Processing movie file upload - IP: ::1
+[2025-10-21 10:09:57] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-21 10:09:57] Movie added with ID:  - IP: ::1
+[2025-10-21 10:10:46] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:10:46] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:10:46] Processing poster file upload - IP: ::1
+[2025-10-21 10:10:46] Processing movie file upload - IP: ::1
+[2025-10-21 10:10:46] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1,"movie_data":{"title":"The Great Adventure","description":"A group of explorers discover a hidden civilization in the depths of the Amazon rainforest, but they soon realize they're not alone in this mysterious world. They must fight for survival while uncovering ancient secrets that could change humanity forever.","year":2024,"rating":7.5,"duration":"2h 15m","language":"English","type":"original","poster_url":"https:\/\/images.unsplash.com\/photo-1489599809505-7c8e1c1bf527?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80","poster_file_path":"posters\/1_68f7400676373.jpg","movie_file_path":"movies\/Alex Warren - Ordinary (Official Music Video)_68f74006768b5.mp4","category_id":1,"featured":1}} - IP: ::1
+[2025-10-21 10:10:46] Movie added with ID:  - IP: ::1
+[2025-10-21 10:10:46] Movie addition completed successfully - IP: ::1
+[2025-10-21 10:11:40] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:11:40] Form data received - {"title":"The Great Adventure","year":2024,"is_series":0,"categories_count":1} - IP: ::1
+[2025-10-21 10:11:40] Processing poster file upload - IP: ::1
+[2025-10-21 10:11:40] Processing movie file upload - IP: ::1
+[2025-10-21 10:11:40] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1,"movie_data":{"title":"The Great Adventure","description":"A group of explorers discover a hidden civilization in the depths of the Amazon rainforest, but they soon realize they're not alone in this mysterious world. They must fight for survival while uncovering ancient secrets that could change humanity forever.","year":2024,"rating":7.5,"duration":"2h 15m","language":"English","type":"original","poster_url":"https:\/\/images.unsplash.com\/photo-1489599809505-7c8e1c1bf527?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80","poster_file_path":"posters\/1_68f7403cbe1e6.jpg","movie_file_path":"movies\/Alex Warren - Ordinary (Official Music Video)_68f7403cbe6b8.mp4","category_id":1,"featured":1}} - IP: ::1
+[2025-10-21 10:11:40] Movie added with ID:  - IP: ::1
+[2025-10-21 10:11:40] Movie addition completed successfully - IP: ::1
+[2025-10-21 10:44:36] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-21 10:44:36] Form data received - {"title":"The Great Adventure454","year":2024,"is_series":1,"categories_count":2} - IP: ::1
+[2025-10-21 10:44:36] Processing poster file upload - IP: ::1
+[2025-10-21 10:44:36] Processing movie file upload - IP: ::1
+[2025-10-21 10:44:36] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":2,"movie_data":{"title":"The Great Adventure454","description":"A group of explorers discover a hidden civilization in the depths of the Amazon rainforest, but they soon realize they're not alone in this mysterious world. They must fight for survival while uncovering ancient secrets that could change humanity forever.","year":2024,"rating":7.5,"duration":"2h 15m","language":"English","type":"translated","poster_url":"https:\/\/images.unsplash.com\/photo-1489599809505-7c8e1c1bf527?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80","poster_file_path":"posters\/1_68f747f45e3ce.jpg","movie_file_path":"movies\/Lionel Richie - Stuck on You_68f747f45ea1c.mp4","category_id":1,"featured":0}} - IP: ::1
+[2025-10-21 10:44:36] Movie added with ID: 1006 - IP: ::1
+[2025-10-21 10:44:36] Movie addition completed successfully - IP: ::1

@@ -1,0 +1,64 @@
+[2025-10-18 14:09:03] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:09:03] No valid action matched, redirecting to index - IP: ::1
+[2025-10-18 14:15:28] Movie process accessed - {"method":"GET","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:15:28] Attempting to delete movie - {"movie_id":1000} - IP: ::1
+[2025-10-18 14:15:28] Files deleted for movie - {"movie_id":1000,"files_deleted":[]} - IP: ::1
+[2025-10-18 14:15:28] Movie deleted successfully - {"movie_id":1000} - IP: ::1
+[2025-10-18 14:16:20] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","is_featured","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-18 14:16:20] Form data received - {"title":"The Great Adventure","year":2025,"is_series":1,"categories_count":2} - IP: ::1
+[2025-10-18 14:16:20] Processing poster file upload - IP: ::1
+[2025-10-18 14:16:20] Processing movie file upload - IP: ::1
+[2025-10-18 14:16:20] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":2} - IP: ::1
+[2025-10-18 14:16:20] Movie added with ID: 1001 - IP: ::1
+[2025-10-18 14:16:20] Categories added for movie - {"categories":["1","4"]} - IP: ::1
+[2025-10-18 14:16:20] Movie addition completed successfully - IP: ::1
+[2025-10-18 14:19:47] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:19:47] No valid action matched, redirecting to index - IP: ::1
+[2025-10-18 14:20:52] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:20:52] No valid action matched, redirecting to index - IP: ::1
+[2025-10-18 14:21:05] Movie process accessed - {"method":"GET","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:21:05] Attempting to delete movie - {"movie_id":8} - IP: ::1
+[2025-10-18 14:21:05] Files deleted for movie - {"movie_id":8,"files_deleted":["poster","movie file"]} - IP: ::1
+[2025-10-18 14:21:05] Movie deleted successfully - {"movie_id":8} - IP: ::1
+[2025-10-18 14:21:10] Movie process accessed - {"method":"GET","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:21:10] Attempting to delete movie - {"movie_id":1001} - IP: ::1
+[2025-10-18 14:21:10] Files deleted for movie - {"movie_id":1001,"files_deleted":["poster","movie file"]} - IP: ::1
+[2025-10-18 14:21:10] Movie deleted successfully - {"movie_id":1001} - IP: ::1
+[2025-10-18 14:21:45] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-18 14:21:45] Form data received - {"title":"The Great Adventure","year":2024,"is_series":1,"categories_count":1} - IP: ::1
+[2025-10-18 14:21:45] Processing poster file upload - IP: ::1
+[2025-10-18 14:21:45] Processing movie file upload - IP: ::1
+[2025-10-18 14:21:45] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-18 14:21:45] Movie added with ID: 1002 - IP: ::1
+[2025-10-18 14:21:45] Categories added for movie - {"categories":["1"]} - IP: ::1
+[2025-10-18 14:21:45] Movie addition completed successfully - IP: ::1
+[2025-10-18 14:22:57] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-18 14:22:57] Form data received - {"title":"WAR","year":2024,"is_series":1,"categories_count":1} - IP: ::1
+[2025-10-18 14:22:57] Processing poster file upload - IP: ::1
+[2025-10-18 14:22:57] Processing movie file upload - IP: ::1
+[2025-10-18 14:22:57] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-18 14:22:57] Movie added with ID: 1003 - IP: ::1
+[2025-10-18 14:22:57] Categories added for movie - {"categories":["1"]} - IP: ::1
+[2025-10-18 14:22:57] Movie addition completed successfully - IP: ::1
+[2025-10-18 14:25:15] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 14:25:15] No valid action matched, redirecting to index - IP: ::1
+[2025-10-18 14:26:02] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-18 14:26:02] Form data received - {"title":"The Great Adventure","year":2024,"is_series":1,"categories_count":1} - IP: ::1
+[2025-10-18 14:26:02] Processing poster file upload - IP: ::1
+[2025-10-18 14:26:02] Processing movie file upload - IP: ::1
+[2025-10-18 14:26:02] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-18 14:26:02] Movie added with ID: 1004 - IP: ::1
+[2025-10-18 14:26:02] Categories added for movie - {"categories":["4"]} - IP: ::1
+[2025-10-18 14:26:02] Movie addition completed successfully - IP: ::1
+[2025-10-18 14:26:58] Movie process accessed - {"method":"POST","post_keys":["title","year","rating","duration","content_type","language","poster_url","description","trailer_url","categories","is_series","add_movie"],"files_keys":["poster_file","movie_file"]} - IP: ::1
+[2025-10-18 14:26:58] Form data received - {"title":"The Great Adventure22","year":2025,"is_series":1,"categories_count":1} - IP: ::1
+[2025-10-18 14:26:58] Processing poster file upload - IP: ::1
+[2025-10-18 14:26:58] Processing movie file upload - IP: ::1
+[2025-10-18 14:26:58] Preparing to add movie to database - {"has_poster_file":true,"has_movie_file":true,"categories_count":1} - IP: ::1
+[2025-10-18 14:26:58] Movie added with ID: 1005 - IP: ::1
+[2025-10-18 14:26:58] Categories added for movie - {"categories":["4"]} - IP: ::1
+[2025-10-18 14:26:58] Movie addition completed successfully - IP: ::1
+[2025-10-18 15:19:31] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 15:19:31] No valid action matched, redirecting to index - IP: ::1
+[2025-10-18 15:20:14] Movie process accessed - {"method":"POST","post_keys":[],"files_keys":[]} - IP: ::1
+[2025-10-18 15:20:14] No valid action matched, redirecting to index - IP: ::1

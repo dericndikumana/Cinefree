@@ -1,0 +1,60 @@
+=== MOVIE PROCESS STARTED ===
+Time: 2025-10-18 14:14:12
+POST: Array
+(
+    [title] => The Great Adventure
+    [year] => 2024
+    [rating] => 7.5
+    [duration] => 2h 15m
+    [content_type] => original
+    [language] => English
+    [poster_url] => https://images.unsplash.com/photo-1489599809505-7c8e1c1bf527?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80
+    [description] => A group of explorers discover a hidden civilization in the depths of the Amazon rainforest, but they soon realize they're not alone in this mysterious world. They must fight for survival while uncovering ancient secrets that could change humanity forever.
+    [trailer_url] => https://www.youtube.com/watch?v=Jg3V3HjdqXI&list=RDJg3V3HjdqXI&start_radio=1UI
+    [categories] => Array
+        (
+            [0] => 1
+            [1] => 9
+        )
+
+    [is_series] => 1
+    [is_featured] => 1
+    [add_movie] => 
+)
+
+FILES: Array
+(
+    [poster_file] => Array
+        (
+            [name] => pexels-christian-heitz-285904-842711.jpg
+            [full_path] => pexels-christian-heitz-285904-842711.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpDCC3.tmp
+            [error] => 0
+            [size] => 1847928
+        )
+
+    [movie_file] => Array
+        (
+            [name] => Bushali - Sindi Mubi [Official Audio].mp4
+            [full_path] => Bushali - Sindi Mubi [Official Audio].mp4
+            [type] => video/mp4
+            [tmp_name] => C:\xampp\tmp\phpDCE3.tmp
+            [error] => 0
+            [size] => 9938630
+        )
+
+)
+
+SESSION: Array
+(
+    [admin_id] => 1
+    [admin_name] => Super Administrator
+    [admin_role] => super_admin
+)
+
+ADD MOVION FORM SUBMITTED
+Title: The Great Adventure
+Database connection: OK
+Simple insert result: SUCCESS
+New movie ID: 1000
